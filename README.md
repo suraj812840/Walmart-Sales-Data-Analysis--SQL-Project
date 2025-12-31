@@ -3,7 +3,7 @@ We are analysing Walmart's sales data to identify high-performing branches and p
 Purposes of the Project
 The main goal of this project is to gain understanding from Walmart's sales data, exploring the various factors that influence sales across different branches.
 About Data
-This project's data was obtained from the Kaggle Walmart Sales Forecasting Competition and it encompasses sales transactions from three Walmart branches situated in Mandalay, Yangon, and Naypyitaw, respectively. The data contains 17 columns and 1000 rows:
+This project's data was obtained from the Kaggle Walmart Sales Forecasting Competition and it encompasses sales transactions from three Waalmart branches situated in Mandalay, Yangon, and Naypyitaw, respectively. The data contains 17 columns and 1000 rows:
 
 Column	Description	Data Type
 invoice_id	Invoice of the sales made	VARCHAR(30)
